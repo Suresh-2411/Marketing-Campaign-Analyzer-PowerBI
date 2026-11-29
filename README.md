@@ -73,11 +73,11 @@ The objective is to transform marketing campaign data into meaningful business i
 
 **1. Marketing Campaign Analysis**
 
-![Marketing Campaign Overview](Images/campaign.png)
+![Marketing Campaign Overview](Images/Campaign.png)
 
 **2. Channel And A/B Analysis**
 
-![Marketing Campaign Analysis](Images/campaign.png)
+![Marketing Campaign Analysis](Images/Channel.png)
 
 ## **👨‍💻 Author**
 
