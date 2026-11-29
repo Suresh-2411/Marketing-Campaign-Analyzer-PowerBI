@@ -83,6 +83,3 @@ The objective is to transform marketing campaign data into meaningful business i
 
 **Suresh Kumar A**
 
-B.E. Computer Science and Engineering | 2026 Graduate
-
-Interested in Data Analytics, Business Intelligence, and Data Visualization.
